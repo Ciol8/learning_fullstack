@@ -8,8 +8,12 @@ function App() {
   return (
     <div className="App">
       <BrowserRouter>
-        <Link to="/createpost">Create a post</Link>
-        <Link to="/">Homepage</Link>
+        <div className='navbar'>
+
+          <Link to="/createpost">Create a post</Link>
+          <Link to="/">Homepage</Link>
+
+        </div>
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/createpost" element={<CreatePost />} />

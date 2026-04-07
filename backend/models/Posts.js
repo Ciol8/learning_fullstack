@@ -15,5 +15,11 @@ module.exports = (sequlize, DataTypes) => {
         },
     });
 
+    Posts.associate = (models) => {
+        Posts.hasMany(models.Comments, {
+            onDelete: "cascade"
+        })
+    }
+
     return Posts;
 }
